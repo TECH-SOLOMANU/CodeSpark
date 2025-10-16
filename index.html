@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeSpark @ NRIIT - HackerRank Contest</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    button {
+      background: #22c55e;
+      color: white;
+      padding: 14px 28px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚀 CodeSpark @ NRIIT</h1>
+  <p>Welcome to the official HackerRank Coding Contest!</p>
+  <p>📅 Date: October 20, 2025<br>⏰ Time: 10:00 AM – 12:00 PM</p>
+
+  <h3>Instructions:</h3>
+  <ul style="text-align:left; display:inline-block;">
+    <li>No copy–paste or external tools allowed.</li>
+    <li>Keep your camera ON during the contest.</li>
+    <li>Stay in fullscreen mode.</li>
+  </ul>
+
+  <br><br>
+  <a href="https://www.hackerrank.com/codesparksnriit" target="_blank">
+    <button>Enter Contest</button>
+  </a>
+
+  <script>
+    // disable copy, paste, inspect, etc.
+    document.addEventListener('copy', e => e.preventDefault());
+    document.addEventListener('paste', e => e.preventDefault());
+    document.addEventListener('cut', e => e.preventDefault());
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('keydown', e => {
+      if (e.ctrlKey && ['c','v','x','u','s','p'].includes(e.key.toLowerCase()) || e.key === 'F12') {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
